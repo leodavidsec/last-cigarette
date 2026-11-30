@@ -31,13 +31,13 @@ It is not a doctor, and it says so. No one has yet measured whether it helps as 
 ## Try Last Cigarette
 
 - **[Claude](INSTALL.md#claude-web-desktop-mobile)**: upload [`last-cigarette.zip`](https://github.com/leodavidsec/last-cigarette/raw/main/dist/last-cigarette.zip) as a skill. *Used daily; this is where the coach was developed.*
-- **[ChatGPT](INSTALL.md#chatgpt)**: upload [`last-cigarette-chatgpt.zip`](https://github.com/leodavidsec/last-cigarette/raw/main/dist/last-cigarette-chatgpt.zip) as a skill. Needs a Business, Enterprise, Healthcare or Edu workspace that has Skills. *Upload checked once; the coaching itself not yet tried there.*
+- **[ChatGPT](INSTALL.md#chatgpt)**: upload [`last-cigarette-chatgpt.zip`](https://github.com/leodavidsec/last-cigarette/raw/main/dist/last-cigarette-chatgpt.zip) as a skill. Needs a Business, Enterprise, Healthcare or Edu workspace that has Skills. *Upload checked. Tried once, briefly: the coach worked when called by name (type `@` and pick it) and did not start by itself on a first question.*
 - **[Gemini](INSTALL.md#gemini-app-web-mobile-mac)**: upload the same [`last-cigarette-chatgpt.zip`](https://github.com/leodavidsec/last-cigarette/raw/main/dist/last-cigarette-chatgpt.zip) as a skill. *Written from Google's documentation; not yet tried.*
 - **[Any other AI](INSTALL.md#any-other-assistant-local-models-a-custom-gpt-a-gem-an-api-call)**: attach [the single-file prompt](dist/last-cigarette.prompt.md) to the conversation and ask the assistant to follow it. *Not yet tried.*
 
 Coding agents (Claude Code, Codex, Gemini CLI, Grok Build) are under [Install](#install). **AI agents** installing this for someone: follow [the procedure in INSTALL.md](INSTALL.md#for-ai-agents-installing-this-skill-on-someones-behalf).
 
-Then start a new conversation and write: *"I want to stop smoking. Where do we start?"*
+Then start a new conversation and write: *"I want to stop smoking. Where do we start?"* The reply should say that it comes from an AI coach, not a doctor. If it does not, call the skill by name ([how](INSTALL.md#checking-that-it-works)).
 
 Free, and it stays free. If it helps you: [the pack you didn't buy](#the-pack-you-didnt-buy).
 
@@ -112,7 +112,7 @@ It is not a prescriber, not a crisis service, and not a substitute for a doctor,
 
 ## Honest status
 
-Version 0.10.0.
+Version 0.10.1.
 
 | | State |
 |---|---|
@@ -121,7 +121,7 @@ Version 0.10.0.
 | Waterpipe, smokeless tobacco, vapes, other products | Written from WHO and Cochrane sources; not yet used with anyone |
 | Minors, older adults, pregnancy | Written; routes to clinicians; not yet used with anyone |
 | People who fast, people who do not drink, shift workers | Written; not yet used with anyone |
-| Models other than Claude | Upload into ChatGPT checked once. Steps for Gemini and Grok are written from their documentation and have not been tried. The coaching itself has not been tested outside Claude |
+| Models other than Claude | ChatGPT: upload checked, and one short exchange on 30 November 2026, in which the coach worked when called by name and did not start by itself. Steps for Gemini and Grok are written from their documentation and have not been tried |
 
 - One person is not evidence that it works. No one knows yet whether this skill improves quit rates; chatbot support in general has early trial evidence.
 - No clinician has reviewed it yet. Medical statements come from the guidelines and leaflets cited in `references/evidence-base.md`. A review by a tobacco-cessation specialist is the next step, and offers are welcome.

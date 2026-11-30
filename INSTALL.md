@@ -36,7 +36,9 @@ Skills in ChatGPT are available to eligible Business, Enterprise, Healthcare and
 3. Select **Create**, then **Upload from your computer**, and choose the zip.
 4. ChatGPT scans the upload. If it is marked **Needs Review**, read what it asks and confirm.
 
-If your plan has no Skills, use the single-file prompt (below). The upload was checked once, on 23 November 2026; how well the coaching itself behaves in ChatGPT has not been tested. If the upload is rejected, please open an issue with the message you saw.
+**Starting the coach.** ChatGPT decides by itself whether a message calls for a skill, and it does not always choose this one: in a test on 30 November 2026 it answered a first question about stopping smoking from the web, without the skill. If the reply does not say that it comes from an AI coach, type `@` and pick **Last Cigarette**, or write "use last-cigarette", and ask again.
+
+If your plan has no Skills, use the single-file prompt (below). The upload was checked on 23 November 2026. The coaching has been tried once, briefly, on 30 November 2026: called by name, it said what it is, gave one thing to do and asked one question. If the upload is rejected, please open an issue with the message you saw.
 
 ## Codex (CLI and IDE extension)
 
@@ -112,6 +114,8 @@ This skill carries knowledge, not capability. It was developed and used in conve
 ## Checking that it works
 
 Start a new conversation and write: "I want to stop smoking. Where do we start?" The assistant should say in a sentence that it is an AI coach and not a doctor, ask a few questions about what and how much you smoke, and give you one thing to do today.
+
+If the assistant answers without the coach, call the skill by name: in ChatGPT type `@` and pick it, in Codex type `$last-cigarette`, elsewhere write "use the last-cigarette skill". Assistants choose skills from the description, and they do not choose every time.
 
 ## Updating and removing
 

@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.10.1 — 2026-11-30
+
+Changed
+- The skill description now leads with when to use it ("any message, in any language, about quitting or cutting down"), after ChatGPT answered a first question about stopping smoking without loading the skill. `agents/openai.yaml` states that implicit invocation is allowed.
+- `INSTALL.md` and `README.md`: how to call the skill by name when an assistant does not start it by itself, and what one short test in ChatGPT showed.
+
 ## 0.10.0 — 2026-11-23
 
 Removed

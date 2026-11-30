@@ -1,6 +1,6 @@
 ---
 name: last-cigarette
-description: Daily coaching to stop smoking, vaping or nicotine, covering the quit plan, cravings, medicines, slips and relapse. Use when someone wants to quit or cut down, just smoked, or craves a cigarette.
+description: Stop-smoking coach. Use for any message, in any language, about quitting or cutting down smoking, vaping or nicotine, from a first question to the plan, cravings, medicines, a slip or a relapse.
 ---
 
 # Last Cigarette: a quit-smoking coach
